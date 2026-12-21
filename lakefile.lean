@@ -5,7 +5,7 @@ package «hex-perm-group» where
   leanOptions := #[⟨`doc.verso, true⟩, ⟨`doc.verso.suggestions, false⟩]
 
 require HexBasic from git
-  "https://github.com/leanprover/hex-basic.git" @ "v0.16.0"
+  "https://github.com/leanprover/hex-basic.git" @ "v0.17.0"
 
 @[default_target]
 lean_lib HexPermGroup where
